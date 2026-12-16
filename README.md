@@ -38,7 +38,7 @@
 
 ## <img src="assets/code.svg" width="28" height="28" align="absmiddle" alt=""> DevCon1 Solutions
 
-**DevCon1 Solutions LLC** is a small IT company in Lauderhill, FL. We help clients with IT support, custom software, and embedded and hardware projects, from web apps and self-hosted tools to touchscreen firmware for microcontroller boards.
+**DevCon1 Solutions LLC** is a small IT company in Lauderhill, FL. We help clients with IT support, custom software, and embedded and hardware projects, from web apps and websites to custom servers and solutions.
 
 ## <img src="assets/core.svg" width="28" height="28" align="absmiddle" alt=""> Tech we work with
 
