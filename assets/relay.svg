@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90">
+  <defs>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        #craft { animation: float 5s ease-in-out infinite alternate }
+        .tx { animation: transmit 7s ease-in-out infinite }
+      }
+      @keyframes float { from {transform:translateY(-4px)} to {transform:translateY(4px)} }
+      @keyframes transmit {
+        0%,12% {stroke-dashoffset:24;opacity:0}
+        30%,70% {opacity:1}
+        88%,100% {stroke-dashoffset:-420;opacity:0}
+      }
+    </style>
+    <linearGradient id="trace">
+      <stop stop-color="#736ffe" stop-opacity="0"/><stop offset=".72" stop-color="#8762ed"/><stop offset="1" stop-color="#35c5e8"/>
+    </linearGradient>
+    <linearGradient id="metal" x2=".8" y2="1">
+      <stop stop-color="#7df2f9"/><stop offset=".48" stop-color="#5999fa"/><stop offset=".49" stop-color="#5c64d9"/><stop offset="1" stop-color="#a960ec"/>
+    </linearGradient>
+    <g id="wing">
+      <path d="M80 47H419l8-8h56l8 8h19" stroke="url(#trace)" fill="none" stroke-width="1.7"/>
+      <path d="M80 47H419l8-8h56l8 8h19" class="tx" stroke="#36d9f4" stroke-dasharray="22 500" stroke-linecap="round" fill="none" stroke-width="3"/>
+      <path d="M378 55h95l6 6h16" fill="none" stroke="url(#trace)" opacity=".54"/>
+      <circle cx="495" cy="61" r="2" fill="#906ded"/>
+      <circle cx="511" cy="47" r="3" fill="#39c7ea"/>
+      <path fill="#9f79ef" d="M535 34q1 12 10 13-9 1-10 13-1-12-10-13 9-1 10-13"/>
+      <circle cx="518" cy="28" r="2" fill="#f498b1"/>
+      <circle cx="554" cy="65" r="1.8" fill="#4cbcec"/>
+    </g>
+    <g id="panel">
+      <rect x="18" y="-10" width="28" height="20" rx="2" fill="#252d70" stroke="#608cf3" stroke-width="2.5"/>
+      <path d="M27-9V9m10-18V9M19 0H45" stroke="#8f8ef8" stroke-width="1.7"/>
+    </g>
+  </defs>
+  <use href="#wing"/><use href="#wing" transform="translate(1200 0) scale(-1 1)"/>
+  <g transform="translate(600 47)">
+    <g id="craft">
+      <g transform="rotate(-19)">
+        <path d="M-22 0H22M0-28v52" stroke="#7588fa" stroke-width="4"/>
+        <use href="#panel"/><use href="#panel" transform="scale(-1 1)"/>
+        <path d="M-12-24a12 10 0 0 0 24 0Z" fill="url(#metal)"/>
+        <rect x="-11" y="-14" width="22" height="31" rx="4" fill="url(#metal)"/>
+        <circle r="6" fill="#171e48"/><circle r="3" fill="#90f4ff"/>
+        <path d="M-7 17H7l2 6H-9Z" fill="#6455c4"/>
+        <circle cy="-29" r="3" fill="#fa95af"/>
+      </g>
+    </g>
+  </g>
+</svg>

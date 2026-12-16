@@ -1,16 +1,18 @@
 <div align="center">
 
+<img src="assets/deep-space.svg" width="100%" alt="">
+
 # Daniel Barba
 
 **Software · embedded & hardware · self-hosted tools**
 
 </div>
 
-## Featured: Home Base
+## <img src="assets/base.svg" width="28" height="28" align="absmiddle" alt=""> Featured: Home Base
 
 [**Home Base**](https://github.com/DanielEduardoBarba/Home_Base) (version 1.29.33) is a self-hosted control plane for a laptop. From a phone or another machine on the network, it helps you run project apps, a terminal, files, git, and Cursor agent chats, plus optional remote AI clients over MCP.
 
-**Key features**
+### Key features
 
 1. **Harness engineering**: Factory floors for multi-agent runs with claims and proving.
 2. **Home Base Bots**: self-hosted teammate AI bots with their own workspaces, group rooms, and scheduled routines.
@@ -20,9 +22,9 @@
 6. **View / Vision**: Linux desktop capture with optional armed control.
 7. **Remote access**: Tailscale, WireGuard, or Cloudflare Tunnel, configured from Settings.
 
-Built with TypeScript, Rust, and Shell.
+*Built with TypeScript, Rust, and Shell.*
 
-## More projects
+## <img src="assets/orbit.svg" width="28" height="28" align="absmiddle" alt=""> More projects
 
 | Project | What it is | Built with |
 |:--|:--|:--|
@@ -34,11 +36,11 @@ Built with TypeScript, Rust, and Shell.
 | [**G-code Editor**](https://github.com/DanielEduardoBarba/gcode-editor) | Editor for Thermwood-style G-code: translate, copy and array, and rotate G-code clusters into one output | C# |
 | [**Markour**](https://apps.apple.com/us/app/markour/id6760632864) | iOS drawing app | React Native, Expo |
 
-## DevCon1 Solutions
+## <img src="assets/code.svg" width="28" height="28" align="absmiddle" alt=""> DevCon1 Solutions
 
-DevCon1 Solutions LLC is a small IT company in Lauderhill, FL. We help clients with IT support, custom software, and embedded and hardware projects, from web apps and self-hosted tools to touchscreen firmware for microcontroller boards.
+**DevCon1 Solutions LLC** is a small IT company in Lauderhill, FL. We help clients with IT support, custom software, and embedded and hardware projects, from web apps and self-hosted tools to touchscreen firmware for microcontroller boards.
 
-## Tech we work with
+## <img src="assets/core.svg" width="28" height="28" align="absmiddle" alt=""> Tech we work with
 
 <div align="center">
 
@@ -48,6 +50,7 @@ DevCon1 Solutions LLC is a small IT company in Lauderhill, FL. We help clients w
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+<br>
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
@@ -59,12 +62,14 @@ DevCon1 Solutions LLC is a small IT company in Lauderhill, FL. We help clients w
 
 </div>
 
-## Contact
+## <img src="assets/uplink.svg" width="28" height="28" align="absmiddle" alt=""> Contact
 
 <div align="center">
 
 [![DevCon1 Solutions](https://img.shields.io/badge/DevCon1_Solutions-devcon1solutions.com-e14e60?style=flat-square)](https://devcon1solutions.com)
 [![Contact](https://img.shields.io/badge/Contact-DevCon1-111111?style=flat-square)](https://devcon1solutions.com/contact)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-e-barba/)
+
+<img src="assets/relay.svg" width="100%" alt="">
 
 </div>
