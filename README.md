@@ -2,13 +2,9 @@
 
 # Daniel Barba
 
-**DevCon1 Solutions LLC · IT, custom software, and embedded & hardware · Lauderhill, FL**
+**Software · embedded & hardware · self-hosted tools**
 
 </div>
-
-## About
-
-DevCon1 Solutions is a small IT company. We help clients with IT support, custom software, and embedded and hardware projects, from web apps and self-hosted tools to touchscreen firmware for microcontroller boards.
 
 ## Featured: Home Base
 
@@ -37,6 +33,10 @@ Built with TypeScript, Rust, and Shell.
 | [**Pistol Training System**](https://github.com/DanielEduardoBarba/Pistol-Training-System) | Prototype training system: a Windows Forms app that talks to units through a hub over radio ([video](https://youtu.be/Ba2qaQILcww)) | C#, C++ |
 | [**G-code Editor**](https://github.com/DanielEduardoBarba/gcode-editor) | Editor for Thermwood-style G-code: translate, copy and array, and rotate G-code clusters into one output | C# |
 | [**Markour**](https://apps.apple.com/us/app/markour/id6760632864) | iOS drawing app | React Native, Expo |
+
+## DevCon1 Solutions
+
+DevCon1 Solutions LLC is a small IT company in Lauderhill, FL. We help clients with IT support, custom software, and embedded and hardware projects, from web apps and self-hosted tools to touchscreen firmware for microcontroller boards.
 
 ## Tech we work with
 
