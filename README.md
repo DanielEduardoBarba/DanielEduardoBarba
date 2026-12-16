@@ -2,63 +2,69 @@
 
 # Daniel Barba
 
-**Building software for web, mobile & embedded**
+**DevCon1 Solutions LLC · IT, custom software, and embedded & hardware · Lauderhill, FL**
 
-<br/>
+</div>
 
-<img src="https://img.shields.io/badge/Available-iOS_%26_Web-111111?style=flat-square&logo=apple&logoColor=white" alt="Available for select work" />
+## About
 
-<br/><br/>
+DevCon1 Solutions is a small IT company. We help clients with IT support, custom software, and embedded and hardware projects, from web apps and self-hosted tools to touchscreen firmware for microcontroller boards.
 
-Full-stack and mobile — commercial platforms, encrypted infrastructure, and iOS apps.<br/>
-Marine, HMIs, IoT, desktop, mobile, and web.
+## Featured: Home Base
 
-<br/><br/>
+[**Home Base**](https://github.com/DanielEduardoBarba/Home_Base) (version 1.29.33) is a self-hosted control plane for a laptop. From a phone or another machine on the network, it helps you run project apps, a terminal, files, git, and Cursor agent chats, plus optional remote AI clients over MCP.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-developdan.com-111111?style=flat-square&logo=safari&logoColor=white)](https://www.developdan.com)
+**Key features**
+
+1. **Harness engineering**: Factory floors for multi-agent runs with claims and proving.
+2. **Home Base Bots**: self-hosted teammate AI bots with their own workspaces, group rooms, and scheduled routines.
+3. **Work**: project control plane in the Work dock for apps, shell, files, git, and agent chat.
+4. **Agent chats & Cursor jobs**: talk to local Cursor agents and hand off longer jobs.
+5. **MCP server**: Streamable HTTP endpoint for remote AI clients, secured with Bearer tokens.
+6. **View / Vision**: Linux desktop capture with optional armed control.
+7. **Remote access**: Tailscale, WireGuard, or Cloudflare Tunnel, configured from Settings.
+
+Built with TypeScript, Rust, and Shell.
+
+## More projects
+
+| Project | What it is | Built with |
+|:--|:--|:--|
+| [**ESP32-S3 Touch 7" Display**](https://github.com/DanielEduardoBarba/ESP32S3_Touch7_Display) | Firmware and on-device web UI for the Waveshare ESP32-S3-Touch-LCD-7, with dual OTA slots and a recovery app | ESP-IDF, C/C++, LVGL, React, Tailwind CSS |
+| [**ESP32 CYD**](https://github.com/DanielEduardoBarba/ESP32_CYD) | Boilerplate for the ESP32-2432S028R "Cheap Yellow Display": TFT and touch, Wi-Fi, BLE, and touch calibration | ESP-IDF, C, LVGL, NimBLE |
+| [**Lawn Flow Website**](https://github.com/DanielEduardoBarba/Lawn_Flow_Site) | Static business website for a landscaping, irrigation, and lawn care company | Next.js, React, Tailwind CSS, TypeScript, Firebase Hosting |
+| [**Marksman: Interactive Gun Range**](https://github.com/DanielEduardoBarba/Interactive_Gun_Range) | Browser-based long-range shooting simulator with per-caliber ballistics ([play it here](https://marksman-shooting.web.app/)) | Vite, React, Tailwind CSS |
+| [**Pistol Training System**](https://github.com/DanielEduardoBarba/Pistol-Training-System) | Prototype training system: a Windows Forms app that talks to units through a hub over radio ([video](https://youtu.be/Ba2qaQILcww)) | C#, C++ |
+| [**G-code Editor**](https://github.com/DanielEduardoBarba/gcode-editor) | Editor for Thermwood-style G-code: translate, copy and array, and rotate G-code clusters into one output | C# |
+| [**Markour**](https://apps.apple.com/us/app/markour/id6760632864) | iOS drawing app | React Native, Expo, Skia |
+
+## Tech we work with
+
+<div align="center">
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![ESP-IDF](https://img.shields.io/badge/ESP--IDF-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![LVGL](https://img.shields.io/badge/LVGL-222222?style=flat-square)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+</div>
+
+## Contact
+
+<div align="center">
+
+[![DevCon1 Solutions](https://img.shields.io/badge/DevCon1_Solutions-devcon1solutions.com-e14e60?style=flat-square)](https://devcon1solutions.com)
+[![Contact](https://img.shields.io/badge/Contact-DevCon1-111111?style=flat-square)](https://devcon1solutions.com/contact)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-e-barba/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/DanielEduardoBarba)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:danieleduardobarba@gmail.com)
-[![DevCon1](https://img.shields.io/badge/DevCon1-Business-e14e60?style=flat-square&logo=rocket&logoColor=white)](https://devcon1solutions.com/contact)
-
-</div>
-
-<br/>
-
-**About** — Engineering across the stack: embedded hardware, self-hosted infrastructure, iOS apps, and web front-ends. Commercial IoT to smaller app experiments.
-
-| iOS | On-prem | Cloud |
-|:---:|:---:|:---:|
-| React Native | Self-hosted infra | AWS · GCP · Firebase |
-
-<br/>
-
-**Selected work**
-
-| | | |
-|:---:|:---|:---|
-| 01 | [**Markour**](https://apps.apple.com/us/app/markour/id6760632864) | iOS drawing app — React Native, Expo, Skia |
-| 02 | [**Bluelink**](https://spotzerobluelink.com) | Marine Cloud IoT — HMI touch, MFD connect, cloud update |
-| 03 | **Nextcloud** | On-prem file server — compliance-driven, local-first |
-| 04 | [**PTS**](https://www.youtube.com/watch?v=Ba2qaQILcww) | Pistol training — C# desktop, USB hub, wireless nodes |
-| 05 | [**DevCon1**](https://devcon1solutions.com) | Business site — Next.js, React, Firebase |
-
-→ **[developdan.com](https://www.developdan.com)**
-
-<br/>
-
-**Stack**
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,ts,js,cs,nodejs,express,firebase,aws,gcp,linux,git,html,css,apple&perline=8" alt="Tech stack" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-*Open to select projects and collaborations.*
 
 </div>
